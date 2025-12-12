@@ -1,0 +1,6 @@
+@Avaliacao.Siemens.API_HostAddress = http://localhost:5121
+
+GET {{Avaliacao.Siemens.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
